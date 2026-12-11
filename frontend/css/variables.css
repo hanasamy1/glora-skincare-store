@@ -1,0 +1,305 @@
+/* ========================================
+   SHARED DESIGN TOKENS
+   Web Project Phase 1 - GLORA / Person 1
+   Values marked as Figma-confirmed come from
+   the supplied Figma measurements/screenshots.
+   ======================================== */
+
+:root {
+    /* Fonts */
+    --font-heading: "Cormorant Garamond", Georgia, serif;
+    --font-body: "Manrope", Arial, sans-serif;
+    --font-logo: "Playfair Display SC", Georgia, serif;
+    --font-navigation: "EB Garamond", Georgia, serif;
+
+    /* Shared colors confirmed in the supplied Navbar/Hero specifications */
+    --color-white: #FFFFFF;
+    --color-book-button-text: #23262D;
+
+    /* Theme-independent Navbar/Hero colors (the supplied design shows these in both themes) */
+    --color-hero-heading: #FFFFFF;
+    --color-navbar-text: #FFFFFF;
+    --color-navbar-divider: rgba(255, 255, 255, 0.14);
+    --color-navbar-button-bg: #FFFFFF;
+    --color-navbar-button-hover: #EDEDED;
+    --color-navbar-button-text: #23262D;
+    --color-navbar-control-border: rgba(255, 255, 255, 0.45);
+    --color-navbar-control-hover: rgba(255, 255, 255, 0.14);
+
+    /* Theme frame backgrounds confirmed from Figma */
+    --color-page-bg-light: #F7F7F7;
+    --color-page-bg-dark: #23262D;
+
+    /* Page frame */
+    --page-width: 1280px;
+    --page-height: 4888px;
+
+    /* Hero frame */
+    --hero-width: 1280px;
+    --hero-height: 785px;
+    --hero-overlay-color: #000000;
+    --hero-overlay-opacity: 0.58;
+
+    /* Hero heading - Figma measurements */
+    --hero-heading-width: 1042px;
+    --hero-heading-height: 31px;
+    --hero-heading-top: 337px;
+    --hero-heading-left: 119px;
+    --hero-heading-size: 42px;
+    --hero-heading-weight: 700;
+    --hero-heading-line-height: 30.03px;
+    --hero-heading-letter-spacing: 1px;
+
+    /* Hero description - Figma measurements */
+    --hero-description-width: 961px;
+    --hero-description-height: 39px;
+    --hero-description-top: 398px;
+    --hero-description-left: 159px;
+    --hero-description-size: 21px;
+    --hero-description-weight: 500;
+    --hero-description-line-height: 38.45px;
+    --hero-description-letter-spacing: 1px;
+    --hero-description-opacity: 0.92;
+
+    /* Hero arrow - Figma measurements */
+    --hero-arrow-width: 23px;
+    --hero-arrow-height: 23px;
+    --hero-arrow-top: 728px;
+    --hero-arrow-left: 629px;
+
+    /* Navbar frame */
+    --navbar-height: 135px;
+    --navbar-padding-x: 59px;
+
+    /* Logo - Figma measurements */
+    --navbar-logo-width: 111px;
+    --navbar-logo-height: 53px;
+    --navbar-logo-top: 45px;
+    --navbar-logo-left: 59px;
+    --navbar-logo-size: 40px;
+    --navbar-logo-weight: 400;
+    --navbar-logo-line-height: 1;
+    --navbar-logo-letter-spacing: 0;
+
+    /* Navigation links - Figma measurements */
+    --navbar-links-width: 563.26px;
+    --navbar-links-height: 26px;
+    --navbar-links-top: 58px;
+    --navbar-links-left: 295px;
+    --navbar-links-gap: 52.06px;
+    --navbar-link-height: 26px;
+    --navbar-link-size: 22px;
+    --navbar-link-weight: 400;
+    --navbar-link-line-height: 25.41px;
+    --navbar-link-letter-spacing: -0.44px;
+    --navbar-home-width: 54px;
+    --navbar-services-width: 63px;
+    --navbar-about-width: 76px;
+    --navbar-contact-width: 89px;
+    --navbar-location-width: 73px;
+
+    /* Book Now - Figma measurements */
+    --book-button-width: 99px;
+    --book-button-height: 42px;
+    --book-button-top: 54px;
+    --book-button-left: 1122px;
+    --book-button-padding-y: 8px;
+    --book-button-padding-x: 16px;
+    --book-text-width: 67px;
+    --book-text-height: 26px;
+    --book-text-size: 15px;
+    --book-text-weight: 600;
+    --book-text-line-height: 25.41px;
+    --book-text-letter-spacing: -0.44px;
+
+    /* Navbar divider - Figma measurements */
+    --navbar-divider-width: 1162px;
+    --navbar-divider-top: 134px;
+    --navbar-divider-left: 59px;
+    --navbar-divider-height: 1px;
+
+    /* Additional task-required Navbar controls (not dimensioned in the supplied Figma notes) */
+    --navbar-theme-left: 1065px;
+    --navbar-control-top: 57px;
+    --navbar-theme-size: 36px;
+
+    /* Shared component defaults */
+    --button-border-radius: 0;
+    --card-border-radius: 0;
+    --focus-outline-width: 2px;
+    --focus-outline-offset: 4px;
+    /* Component detail sizes used by components.css */
+    --navbar-control-border-width: 1px;
+    --theme-icon-font-size: 21px;
+    --hero-content-inline-gutter: 40px;
+    --navbar-tablet-gap-min: 12px;
+    --navbar-tablet-gap-fluid: 2.2vw;
+    --navbar-tablet-link-min-size: 14px;
+    --navbar-tablet-link-fluid-size: 1.45vw;
+    --navbar-tablet-cart-right: 330px;
+    --navbar-tablet-login-right: 220px;
+    --navbar-tablet-theme-right: 145px;
+    --navbar-tablet-button-right: 59px;
+    --navbar-mobile-gap-min: 8px;
+    --navbar-mobile-links-height: 26px;
+    --navbar-mobile-inline-padding: 20px;
+    --navbar-mobile-height: 120px;
+    --navbar-mobile-logo-top: 20px;
+    --navbar-mobile-logo-height: 42px;
+    --navbar-mobile-logo-size: 30px;
+    --navbar-mobile-control-top: 22px;
+    --navbar-mobile-button-top: 75px;
+    --navbar-mobile-button-right: 20px;
+    --navbar-mobile-button-width: 95px;
+    --navbar-mobile-button-height: 36px;
+    --navbar-mobile-button-font-size: 13px;
+    --navbar-mobile-navigation-top: 78px;
+    --navbar-mobile-navigation-width-offset: 150px;
+    --navbar-mobile-navigation-gap: 16px;
+    --navbar-mobile-navigation-gap-fluid: 2vw;
+    --navbar-mobile-link-font-size: 14px;
+    --navbar-mobile-divider-top: 119px;
+    --navbar-mobile-divider-inset: 20px;
+    --hero-mobile-content-top: 300px;
+    --hero-mobile-title-min-size: 27px;
+    --hero-mobile-title-fluid-size: 5vw;
+    --hero-mobile-title-max-size: 36px;
+    --hero-mobile-title-line-height: 1.15;
+    --hero-mobile-description-top-gap: 20px;
+    --hero-mobile-description-size: 16px;
+    --hero-mobile-description-line-height: 1.6;
+    --hero-mobile-arrow-bottom: 34px;
+    --small-mobile-logo-size: 25px;
+    --small-mobile-navigation-width-offset: 130px;
+    --small-mobile-navigation-gap: 10px;
+    --small-mobile-link-font-size: 12px;
+    --small-mobile-description-size: 14px;
+}
+
+html[data-theme="light"] {
+    color-scheme: light;
+    --color-page-bg: var(--color-page-bg-light);
+}
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+    --color-page-bg: var(--color-page-bg-dark);
+}
+
+/* ===== Person 2: About + Gallery + Features ===== */
+:root {
+    --about-bg: #F7F7F7;
+    --about-text: #2C2C2C;
+    --about-accent: #FFC964;       /* stat frame */
+    --about-label: #FFA600;        /* "About Us", "Our Services", icons */
+    --about-heading: #1D1D1D;      /* headings, paragraph, feature text */
+    --gallery-label: #FFFFFF;
+    --gallery-overlay: #000000;
+    --about-block-height: 1706px;  /* Figma: FAQ ("Why Choose Us") starts at 2491 - Hero 785 */
+    --about-feature-text: #1D1D1D;
+    --font-display: var(--font-heading); /* team-agreed replacement for Roslindale */
+}
+
+html[data-theme="dark"] {
+    --about-bg: #23262D;           /* Figma Dark frame */
+    --about-text: #FFFFFF;         /* "35" + label */
+    --about-accent: #FFC964;       /* stat frame */
+    --about-label: #FFA600;        /* About Us, Our Services, icons */
+    --about-heading: #F5F5F5;      /* title + paragraph */
+    --about-feature-text: #ECECEC; /* feature title + description */
+    --gallery-label: #FFFFFF;
+}
+
+/* ===== Person 2: fonts and sizes used by about.css ===== */
+:root {
+    --about-inner-width: 1280px;
+    --about-stat-top: 123px;
+    --about-stat-left: 83px;
+    --about-stat-width: 194px;
+    --about-stat-height: 143.7px;
+    --about-frame-top: 18.36px;
+    --about-frame-width: 194px;
+    --about-frame-height: 106.18px;
+    --about-number-top: 42.31px;
+    --about-number-left: 23.95px;
+    --about-number-width: 49.5px;
+    --about-number-height: 51.09px;
+    --font-raleway: "Raleway", sans-serif;
+    --about-number-font-size: 43.91px;
+    --about-number-line-height: 27.39px;
+    --about-label-top: 55.09px;
+    --about-label-left: 86.22px;
+    --about-label-width: 90px;
+    --about-label-height: 36px;
+    --font-old-standard-tt: "Old Standard TT", serif;
+    --about-label-font-size: 16.6px;
+    --about-label-line-height: 17.8px;
+    --about-label-letter-spacing: -0.31px;
+    --about-eyebrow-top: 124px;
+    --about-eyebrow-left: 333px;
+    --about-eyebrow-width: 95px;
+    --about-eyebrow-height: 32px;
+    --about-eyebrow-font-size: 17px;
+    --about-eyebrow-line-height: 31.37px;
+    --about-eyebrow-letter-spacing: 3px;
+    --about-title-top: 169px;
+    --about-title-left: 333px;
+    --about-title-width: 288px;
+    --about-title-height: 126px;
+    --about-title-font-size: 28px;
+    --about-title-line-height: 42px;
+    --about-title-letter-spacing: -0.55px;
+    --about-text-top: 102px;
+    --about-text-left: 678px;
+    --about-text-width: 519px;
+    --font-manrope: "Manrope", sans-serif;
+    --about-text-font-size: 16px;
+    --about-text-line-height: 31.37px;
+    --gallery-item-top: 478px;
+    --gallery-item-width: 254px;
+    --gallery-item-height: 373px;
+    --gallery-item-1-left: 75px;
+    --gallery-item-2-left: 367px;
+    --gallery-item-3-left: 659px;
+    --gallery-item-4-left: 951px;
+    --gallery-item-img-width: 254px;
+    --gallery-item-img-height: 373px;
+    --gallery-label-font-size: 20px;
+    --gallery-label-line-height: 31.37px;
+    --features-eyebrow-top: 971.29px;
+    --features-eyebrow-left: 80px;
+    --features-eyebrow-width: 117px;
+    --features-eyebrow-height: 28px;
+    --features-eyebrow-font-size: 14.92px;
+    --features-eyebrow-line-height: 27.53px;
+    --features-eyebrow-letter-spacing: 2.63px;
+    --features-title-top: 1017px;
+    --features-title-left: 80px;
+    --features-title-width: 265px;
+    --features-title-height: 74px;
+    --features-title-font-size: 22.81px;
+    --features-title-line-height: 36.85px;
+    --features-title-letter-spacing: -0.48px;
+    --features-row-1-top: 963px;
+    --features-row-1-left: 357px;
+    --features-row-1-gap: 6px;
+    --features-row-2-top: 1190px;
+    --features-row-2-left: 70px;
+    --features-row-2-gap: 9px;
+    --features-row-3-top: 1436px;
+    --features-row-3-left: 70px;
+    --features-row-3-gap: 9px;
+    --feature-width: 278px;
+    --feature-gap: 7px;
+    --feature-icon-width: 34px;
+    --feature-icon-height: 34px;
+    --feature-icon-svg-width: 34px;
+    --feature-icon-svg-height: 34px;
+    --feature-title-height: 32px;
+    --feature-title-font-size: 16px;
+    --feature-title-line-height: 31.37px;
+    --feature-text-width: 231px;
+    --feature-text-height: 57px;
+    --feature-text-font-size: 10px;
+    --feature-text-line-height: 19px;
+}

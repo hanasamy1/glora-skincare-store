@@ -1,0 +1,11 @@
+FONT SETUP - WEB PROJECT PHASE 1
+
+The project loads these Google Fonts in index.html:
+- Cormorant Garamond 700: agreed free replacement for the unavailable Roslindale font.
+- Manrope 400, 500, 600: body copy and button text.
+- EB Garamond 400: Navbar links.
+- Playfair Display SC 400: logo.
+
+Cormorant Garamond is loaded as a real web font, not only declared as a CSS fallback.
+The Google Fonts stylesheet requires an internet connection. If offline use is required,
+provide licensed local font files and update the @font-face declarations accordingly.

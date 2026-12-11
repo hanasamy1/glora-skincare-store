@@ -1,0 +1,150 @@
+/* ===== Person 2: About section ===== */
+.about {
+    position: relative;
+    background-color: var(--about-bg);
+    color: var(--about-text);
+    height: var(--about-block-height);
+}
+
+.about__inner {
+    position: relative;
+    width: var(--about-inner-width);
+    height: 100%;
+    margin: 0 auto;
+}
+
+/* Stat block: 194 x 143.7 */
+.about__stat {
+    position: absolute;
+    top: var(--about-stat-top);
+    left: var(--about-stat-left);
+    width: var(--about-stat-width);
+    height: var(--about-stat-height);
+}
+
+/* Yellow frame: 194 x 106.18 */
+.about__frame {
+    position: absolute;
+    top: var(--about-frame-top);
+    left: 0;
+    width: var(--about-frame-width);
+    height: var(--about-frame-height);
+    border-left: 4px solid var(--about-accent);
+    border-right: 4px solid var(--about-accent);
+    background:
+        linear-gradient(var(--about-accent), var(--about-accent)) 0 0 / 60px 3.2px no-repeat,
+        linear-gradient(var(--about-accent), var(--about-accent)) 100% 0 / 59px 3.2px no-repeat,
+        linear-gradient(var(--about-accent), var(--about-accent)) 0 100% / 60px 3.2px no-repeat,
+        linear-gradient(var(--about-accent), var(--about-accent)) 100% 100% / 59px 3.2px no-repeat;
+    background-origin: border-box;
+}
+
+/* Number "35": 49.5 x 51.09 */
+.about__number {
+    position: absolute;
+    top: var(--about-number-top);
+    left: var(--about-number-left);
+    width: var(--about-number-width);
+    height: var(--about-number-height);
+    display: flex;
+    align-items: center;
+    font-family: var(--font-raleway);
+    font-weight: 700;
+    font-size: var(--about-number-font-size);
+    line-height: var(--about-number-line-height);
+    letter-spacing: 0;
+    text-transform: uppercase;
+    color: var(--about-text);
+}
+
+/* "years of experience": 90 x 36 */
+.about__label {
+    position: absolute;
+    top: var(--about-label-top);
+    left: var(--about-label-left);
+    width: var(--about-label-width);
+    height: var(--about-label-height);
+    font-family: var(--font-old-standard-tt);
+    font-weight: 400;
+    font-size: var(--about-label-font-size);
+    line-height: var(--about-label-line-height);
+    letter-spacing: var(--about-label-letter-spacing);
+    text-transform: lowercase;
+    white-space: nowrap;
+    color: var(--about-text);
+}
+
+/* ---------- Intro (positions = Figma top - 785) ---------- */
+.about__eyebrow {
+    position: absolute; top: var(--about-eyebrow-top); left: var(--about-eyebrow-left); width: var(--about-eyebrow-width); height: var(--about-eyebrow-height);
+    font-family: var(--font-raleway); font-weight: 400; font-size: var(--about-eyebrow-font-size);
+    line-height: var(--about-eyebrow-line-height); letter-spacing: var(--about-eyebrow-letter-spacing); color: var(--about-label); white-space: nowrap;
+}
+.about__title {
+    position: absolute; top: var(--about-title-top); left: var(--about-title-left); width: var(--about-title-width); height: var(--about-title-height);
+    font-family: var(--font-display); font-weight: 700; font-size: var(--about-title-font-size);
+    line-height: var(--about-title-line-height); letter-spacing: var(--about-title-letter-spacing); color: var(--about-heading);
+}
+.about__text {
+    position: absolute; top: var(--about-text-top); left: var(--about-text-left); width: var(--about-text-width); /* top/left read from Figma screenshot; verify */
+    font-family: var(--font-manrope); font-weight: 400; font-size: var(--about-text-font-size);
+    line-height: var(--about-text-line-height); letter-spacing: 0; color: var(--about-heading);
+}
+
+/* ---------- Gallery: 254 x 373, top 1263 ---------- */
+.gallery__item {
+    position: absolute; top: var(--gallery-item-top); width: var(--gallery-item-width); height: var(--gallery-item-height); margin: 0; overflow: hidden;
+}
+.gallery__item--1 { left: var(--gallery-item-1-left); }
+.gallery__item--2 { left: var(--gallery-item-2-left); }
+.gallery__item--3 { left: var(--gallery-item-3-left); }
+.gallery__item--4 { left: var(--gallery-item-4-left); }
+.gallery__item img {
+    display: block; width: var(--gallery-item-img-width); height: var(--gallery-item-img-height); object-fit: cover;
+}
+.gallery__item::after {            /* black overlay from Figma */
+    content: ""; position: absolute; inset: 0; background: var(--gallery-overlay); opacity: 0.2; pointer-events: none;
+}
+.gallery__item--3::after { opacity: 0.38; }
+.gallery__item--4::after { opacity: 0.35; }
+.gallery__label {
+    position: absolute; inset: 0; z-index: 1; display: flex; align-items: center; justify-content: center;
+    font-family: var(--font-display); font-weight: 700; font-size: var(--gallery-label-font-size);
+    line-height: var(--gallery-label-line-height); color: var(--gallery-label);
+}
+
+/* ---------- Features ---------- */
+.features__eyebrow {
+    position: absolute; top: var(--features-eyebrow-top); left: var(--features-eyebrow-left); width: var(--features-eyebrow-width); height: var(--features-eyebrow-height);
+    font-family: var(--font-raleway); font-weight: 400; font-size: var(--features-eyebrow-font-size);
+    line-height: var(--features-eyebrow-line-height); letter-spacing: var(--features-eyebrow-letter-spacing); color: var(--about-label); white-space: nowrap;
+}
+.features__title {
+    position: absolute; top: var(--features-title-top); left: var(--features-title-left); width: var(--features-title-width); height: var(--features-title-height);
+    font-family: var(--font-display); font-weight: 700; font-size: var(--features-title-font-size);
+    line-height: var(--features-title-line-height); letter-spacing: var(--features-title-letter-spacing); color: var(--about-heading);
+}
+.features__row { position: absolute; display: flex; }
+.features__row--1 { top: var(--features-row-1-top);  left: var(--features-row-1-left); gap: var(--features-row-1-gap); }
+.features__row--2 { top: var(--features-row-2-top); left: var(--features-row-2-left);  gap: var(--features-row-2-gap); }
+.features__row--3 { top: var(--features-row-3-top); left: var(--features-row-3-left);  gap: var(--features-row-3-gap); } /* Figma 2221 - 785 */
+
+.feature {
+    width: var(--feature-width); display: flex; flex-direction: column; align-items: center; gap: var(--feature-gap); text-align: center;
+}
+.feature__icon { width: var(--feature-icon-width); height: var(--feature-icon-height); color: var(--about-label); }
+.feature__icon { display: flex; align-items: center; justify-content: center; }
+.feature__icon img { flex: none; max-width: none; }
+.feature__title {
+    height: var(--feature-title-height); font-family: var(--font-display); font-weight: 700; font-size: var(--feature-title-font-size);
+    line-height: var(--feature-title-line-height); color: var(--about-feature-text);
+}
+.feature__text {
+    width: var(--feature-text-width); height: var(--feature-text-height); font-family: var(--font-manrope); font-weight: 400;
+    font-size: var(--feature-text-font-size); line-height: var(--feature-text-line-height); color: var(--about-feature-text);
+}
+
+/* Figma: the first service title is uppercase */
+.features__row--1 .feature:first-child .feature__title { text-transform: uppercase; }
+/* Figma dark frame shows 7 services (rows 1 and 2 only) */
+html[data-theme="dark"] .features__row--3 { display: none; }
