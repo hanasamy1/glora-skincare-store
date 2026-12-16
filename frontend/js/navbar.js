@@ -1,7 +1,3 @@
-/* ========================================
-   NAVBAR INTERACTIONS
-   Theme control + shared cart-count display
-   ======================================== */
 (function () {
     "use strict";
 
@@ -66,7 +62,6 @@
     window.addEventListener("cartUpdated", readCartCount);
     window.addEventListener("storage", readCartCount);
 
-    // Public hook for the Cart page/team integration.
     window.updateNavbarCartCount = updateNavbarCartCount;
 
     updateThemeToggle();

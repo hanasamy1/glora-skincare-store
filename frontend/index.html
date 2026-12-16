@@ -6,29 +6,32 @@
     <meta name="theme-color" content="#F7F7F7">
     <title>GLORA | Skincare</title>
 
-    <!-- Font families used by the shared design system.
-         Cormorant Garamond is the agreed free replacement for Roslindale. -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=EB+Garamond:wght@400&family=Manrope:wght@400;500;600&family=Playfair+Display+SC:wght@400&display=swap" rel="stylesheet">
 
-    <!-- Person 2 fonts (About section) -->
     <link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:wght@400&family=Raleway:wght@400;700&display=swap" rel="stylesheet">
 
-    <!-- Shared CSS: keep this order so variables load before their consumers. -->
     <link rel="stylesheet" href="css/variables.css">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/components.css">
     <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet" href="css/faq.css">
+    <link rel="stylesheet" href="css/testimonials.css">
+    <link rel="stylesheet" href="css/landing-bottom.css">
 
-    <!-- Shared JavaScript. Deferred scripts execute in document order. -->
     <script src="js/theme.js"></script>
+    <script src="js/api.js" defer></script>
+    <script src="js/home.js" defer></script>
+    <script src="js/landing-bottom.js" defer></script>
     <script src="js/navbar.js" defer></script>
     <script src="js/features.js" defer></script>
+    <script src="js/faq.js" defer></script>
+    <script src="js/testimonials.js" defer></script>
 </head>
 <body>
     <main class="page-container">
-        <!-- Hero Section -->
+
         <section class="hero" id="home" aria-label="Welcome to GLORA">
             <img
                 src="assets/images/hero_image.jpg"
@@ -40,7 +43,6 @@
             >
             <div class="hero__overlay" aria-hidden="true"></div>
 
-            <!-- Navbar -->
             <header class="navbar">
                 <a href="#home" class="navbar__logo" aria-label="GLORA home">GLORA</a>
 
@@ -61,11 +63,9 @@
                     <span class="theme-toggle__icon" id="theme-toggle-icon" aria-hidden="true">☾</span>
                 </button>
 
-                <!-- Existing Figma CTA retained without changing its measured frame. -->
-                <a href="#services" class="navbar__button"><span class="navbar__button-label">Book Now</span></a>
+                <a href="pages/products.html" class="navbar__button"><span class="navbar__button-label">Book Now</span></a>
             </header>
 
-            <!-- Hero content: original GLORA copy retained. -->
             <div class="hero__content">
                 <h1 class="hero__title">Discover Your Natural Glow</h1>
                 <p class="hero__description">
@@ -73,7 +73,6 @@
                 </p>
             </div>
 
-            <!-- Figma down-arrow frame: 23 x 23px at left 629px, top 728px. -->
             <a href="#about" class="hero__scroll" aria-label="Scroll to the next section">
                 <svg class="hero__arrow" width="23" height="23" viewBox="0 0 23 23" fill="none" aria-hidden="true" focusable="false">
                     <path d="M5 8.5L11.5 15L18 8.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
@@ -81,31 +80,22 @@
             </a>
         </section>
 
-        <!-- ===== Person 2: About ===== -->
         <section class="about" id="about">
             <div class="about__inner">
 
-                <!-- Stat -->
                 <div class="about__stat">
                     <div class="about__frame"></div>
                     <span class="about__number">35</span>
                     <p class="about__label">Years<br>of experience</p>
                 </div>
 
-                <!-- Intro -->
                 <p class="about__eyebrow">About Us</p>
                 <h2 class="about__title">Who We Are: Crafting Memorable Skincare, One Ritual At A Time</h2>
                 <p class="about__text">At our core, we believe that every skin deserves care that feels like home. With a passion for quality and personalized routines, we carefully curate a selection of skincare that caters to every skin type's needs, from gentle daily essentials to luxury treatments. Our commitment is to provide not just a product, but a ritual where confidence is built, ensuring comfort, quality, and an exceptional glow at every step of your journey.</p>
 
-                <!-- Gallery -->
                 <div class="gallery">
-                    <figure class="gallery__item gallery__item--1"><img src="assets/images/gallery-1.jpg" alt="Cleansers"><figcaption class="gallery__label">Cleansers</figcaption></figure>
-                    <figure class="gallery__item gallery__item--2"><img src="assets/images/gallery-2.jpg" alt="Serums"><figcaption class="gallery__label">Serums</figcaption></figure>
-                    <figure class="gallery__item gallery__item--3"><img src="assets/images/gallery-3.jpg" alt="Moisturizers"><figcaption class="gallery__label">Moisturizers</figcaption></figure>
-                    <figure class="gallery__item gallery__item--4"><img src="assets/images/gallery-4.jpg" alt="Sunscreen"><figcaption class="gallery__label">Sunscreen</figcaption></figure>
                 </div>
 
-                <!-- Features -->
                 <p class="features__eyebrow" id="services">Our Services</p>
                 <h2 class="features__title">Experience Comfort, Convenience, And Care</h2>
                 <div class="features__row features__row--1"></div>
@@ -115,7 +105,34 @@
             </div>
         </section>
 
-        <!-- Remaining landing-page sections are owned by the other team members. -->
+        <section class="faq" id="why-choose-us">
+            <img src="assets/images/gallery-2.jpg" alt="Skincare products" class="faq__image">
+            <div><p class="eyebrow">Why Choose Us</p><h2>Unmatched Quality, Trust, And Care</h2><div id="faq-list"></div></div>
+        </section>
+        <section class="testimonials" id="testimonials">
+            <p class="eyebrow">Testimonials</p><h2>What Our Customers Say</h2>
+            <div class="arrows"><button id="t-prev" type="button" aria-label="Previous">‹</button><button id="t-next" type="button" aria-label="Next">›</button></div>
+            <div class="testimonials__grid" id="testimonials-grid"></div><div class="dots" id="t-dots"></div>
+        </section>
+        <section class="showcase">
+            <p class="eyebrow">Our Products</p><h2>Explore Our Extensive Skincare Offerings</h2>
+            <p class="showcase__intro">Our favourite cleansers, serums, moisturizers and sunscreens, chosen to fit your daily routine.</p>
+            <div class="arrows"><button id="prev" type="button" aria-label="Previous">‹</button><button id="next" type="button" aria-label="Next">›</button></div>
+            <div class="showcase__track" id="track"></div>
+            <a class="showcase__find" href="pages/products.html">Find<br>Your Routine</a>
+        </section>
+        <section class="news" id="contact">
+            <p>Join the GLORA Club and get skincare tips and new offers straight to your inbox.</p>
+            <form id="news-form" novalidate><input id="news-email" type="email" placeholder="Your email"><button>Subscribe</button><p id="news-msg"></p></form>
+        </section>
+        <footer class="foot" id="location">
+            <div class="foot__top"><b>GLORA</b>
+                <div><a href="#home">Home</a><a href="#about">About us</a><a href="#services">Services</a></div>
+                <div><a href="pages/products.html">Products</a><a href="pages/cart.html">Cart</a><a href="pages/login.html">Login / Register</a></div>
+                <div><a href="pages/manage.html">Manage</a><span>Alexandria, Egypt</span></div>
+                <div><span>hello@glora.example</span></div></div>
+            <div class="foot__bar">&copy; 2026 GLORA. All Rights Reserved.</div>
+        </footer>
     </main>
 </body>
 </html>

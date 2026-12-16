@@ -1,0 +1,10 @@
+.testimonials { height: 490px; padding: 55px 71px 0; position: relative; }
+.testimonials__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 37px; margin-top: 24px; }
+.testimonial { height: 237px; padding: 28px; display: flex; gap: 20px; background: var(--lb-card); }
+.testimonial img { width: 72px; height: 72px; border-radius: 50%; }
+.testimonial small, .testimonial__stars { display: block; margin-top: 4px; }
+.testimonial__stars { color: var(--lb-accent); }
+.testimonial p { margin-top: 18px; line-height: 1.7; }
+.dots { display: flex; justify-content: center; gap: 8px; margin-top: 36px; }
+.dots i { width: 8px; height: 8px; border-radius: 4px; background: #8886; }
+.dots i.on { width: 32px; background: #888; }

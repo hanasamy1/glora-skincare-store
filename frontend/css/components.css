@@ -1,12 +1,3 @@
-/* ========================================
-   SHARED COMPONENTS + PERSON 1 SECTIONS
-   Web Project Phase 1 - GLORA
-   All measured values and colors are sourced
-   from variables.css; no design values are
-   duplicated as literals in component rules.
-   ======================================== */
-
-/* Shared button and card primitives for the team */
 .button {
     display: inline-flex;
     align-items: center;
@@ -21,9 +12,6 @@
     border-radius: var(--card-border-radius);
 }
 
-/* ========================================
-   HERO
-   ======================================== */
 .hero {
     position: relative;
     isolation: isolate;
@@ -116,9 +104,6 @@
     color: inherit;
 }
 
-/* ========================================
-   NAVBAR
-   ======================================== */
 .navbar {
     position: absolute;
     z-index: 10;
@@ -220,8 +205,6 @@
     line-height: 1;
 }
 
-/* Login and Shopping Cart are omitted from the Navbar to match the supplied Figma. */
-
 .navbar__button {
     position: absolute;
     top: var(--book-button-top);
@@ -255,11 +238,6 @@
     background-color: var(--color-navbar-button-hover);
 }
 
-/* ========================================
-   RESPONSIVE FALLBACKS
-   The supplied Figma measurements remain exact
-   at the 1280px desktop frame.
-   ======================================== */
 @media (max-width: 1279px) {
     .navbar__navigation {
         left: 50%;

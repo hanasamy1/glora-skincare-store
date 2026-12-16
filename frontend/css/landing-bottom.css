@@ -1,0 +1,29 @@
+:root { --lb-text: #23262D; --lb-card: #EBEBEB; --lb-accent: #E0A030; }
+html[data-theme="dark"] { --lb-text: #F7F7F7; --lb-card: #3A3D44; }
+.faq, .testimonials, .showcase, .news { color: var(--lb-text); overflow: hidden; }
+.eyebrow { color: var(--lb-accent); }
+:is(.faq, .testimonials, .showcase) h2 { font: 700 32px var(--font-heading); }
+.arrows { position: absolute; right: 71px; top: 70px; display: flex; gap: 14px; }
+.arrows button { width: 34px; height: 34px; border-radius: 50%; border: 0; cursor: pointer; font-size: 22px; background: var(--lb-text); color: var(--lb-card); }
+.showcase { height: 940px; position: relative; padding: 40px 71px 0; }
+.showcase__intro { margin-top: 14px; max-width: 1100px; }
+.showcase__track::before { content: ""; position: absolute; left: 0; right: 0; top: 686px; border-top: 1px solid #8886; }
+.showcase__card { position: absolute; left: 0; top: 529px; width: 98px; height: 326px; }
+.showcase__card img { width: 100%; height: 100%; object-fit: cover; }
+.showcase__card:last-child { left: auto; right: 0; top: 366px; width: 101px; height: 478px; }
+.showcase__card--main { left: 394px; top: 301px; width: 675px; height: 478px; }
+.showcase__card--main h3 { position: absolute; left: -157px; top: 135px; font: 700 40px var(--font-heading); }
+.showcase__find { position: absolute; left: 117px; top: 757px; font: 700 24px/1.3 var(--font-heading); }
+.news { height: 170px; width: 1070px; margin: 0 auto; margin-top: 35px; padding: 0 56px; background: var(--lb-card); display: flex; justify-content: space-between; align-items: center; gap: 40px; }
+.news > p { max-width: 520px; line-height: 1.8; }
+.news input, .news button { height: 44px; padding: 0 14px; border: 1px solid #8886; }
+.news input { width: 250px; background: #fff; color: #23262D; }
+.news button { background: var(--lb-text); color: var(--lb-card); cursor: pointer; }
+.foot { height: 283px; color: #23262D; }
+.foot__top { height: 195px; background: #fff; padding: 0 71px; display: grid; grid-template-columns: 2fr 1fr 1fr 2fr 1.4fr; align-items: center; line-height: 2.6; }
+.foot__top b { font: 32px var(--font-logo); }
+.foot__top :is(a, span) { display: block; }
+.foot__bar { height: 88px; padding: 0 71px; display: flex; align-items: center; background: #23262D; color: #fff; }
+
+body:not(.inner) { min-width: 1280px; }
+html[data-theme="dark"] .showcase__card--main img { filter: brightness(0.55); }

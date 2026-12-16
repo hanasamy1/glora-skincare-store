@@ -1,22 +1,13 @@
-/* ========================================
-   SHARED DESIGN TOKENS
-   Web Project Phase 1 - GLORA / Person 1
-   Values marked as Figma-confirmed come from
-   the supplied Figma measurements/screenshots.
-   ======================================== */
-
 :root {
-    /* Fonts */
+
     --font-heading: "Cormorant Garamond", Georgia, serif;
     --font-body: "Manrope", Arial, sans-serif;
     --font-logo: "Playfair Display SC", Georgia, serif;
     --font-navigation: "EB Garamond", Georgia, serif;
 
-    /* Shared colors confirmed in the supplied Navbar/Hero specifications */
     --color-white: #FFFFFF;
     --color-book-button-text: #23262D;
 
-    /* Theme-independent Navbar/Hero colors (the supplied design shows these in both themes) */
     --color-hero-heading: #FFFFFF;
     --color-navbar-text: #FFFFFF;
     --color-navbar-divider: rgba(255, 255, 255, 0.14);
@@ -26,21 +17,17 @@
     --color-navbar-control-border: rgba(255, 255, 255, 0.45);
     --color-navbar-control-hover: rgba(255, 255, 255, 0.14);
 
-    /* Theme frame backgrounds confirmed from Figma */
     --color-page-bg-light: #F7F7F7;
     --color-page-bg-dark: #23262D;
 
-    /* Page frame */
     --page-width: 1280px;
     --page-height: 4888px;
 
-    /* Hero frame */
     --hero-width: 1280px;
     --hero-height: 785px;
     --hero-overlay-color: #000000;
     --hero-overlay-opacity: 0.58;
 
-    /* Hero heading - Figma measurements */
     --hero-heading-width: 1042px;
     --hero-heading-height: 31px;
     --hero-heading-top: 337px;
@@ -50,7 +37,6 @@
     --hero-heading-line-height: 30.03px;
     --hero-heading-letter-spacing: 1px;
 
-    /* Hero description - Figma measurements */
     --hero-description-width: 961px;
     --hero-description-height: 39px;
     --hero-description-top: 398px;
@@ -61,17 +47,14 @@
     --hero-description-letter-spacing: 1px;
     --hero-description-opacity: 0.92;
 
-    /* Hero arrow - Figma measurements */
     --hero-arrow-width: 23px;
     --hero-arrow-height: 23px;
     --hero-arrow-top: 728px;
     --hero-arrow-left: 629px;
 
-    /* Navbar frame */
     --navbar-height: 135px;
     --navbar-padding-x: 59px;
 
-    /* Logo - Figma measurements */
     --navbar-logo-width: 111px;
     --navbar-logo-height: 53px;
     --navbar-logo-top: 45px;
@@ -81,7 +64,6 @@
     --navbar-logo-line-height: 1;
     --navbar-logo-letter-spacing: 0;
 
-    /* Navigation links - Figma measurements */
     --navbar-links-width: 563.26px;
     --navbar-links-height: 26px;
     --navbar-links-top: 58px;
@@ -98,7 +80,6 @@
     --navbar-contact-width: 89px;
     --navbar-location-width: 73px;
 
-    /* Book Now - Figma measurements */
     --book-button-width: 99px;
     --book-button-height: 42px;
     --book-button-top: 54px;
@@ -112,23 +93,20 @@
     --book-text-line-height: 25.41px;
     --book-text-letter-spacing: -0.44px;
 
-    /* Navbar divider - Figma measurements */
     --navbar-divider-width: 1162px;
     --navbar-divider-top: 134px;
     --navbar-divider-left: 59px;
     --navbar-divider-height: 1px;
 
-    /* Additional task-required Navbar controls (not dimensioned in the supplied Figma notes) */
     --navbar-theme-left: 1065px;
     --navbar-control-top: 57px;
     --navbar-theme-size: 36px;
 
-    /* Shared component defaults */
     --button-border-radius: 0;
     --card-border-radius: 0;
     --focus-outline-width: 2px;
     --focus-outline-offset: 4px;
-    /* Component detail sizes used by components.css */
+
     --navbar-control-border-width: 1px;
     --theme-icon-font-size: 21px;
     --hero-content-inline-gutter: 40px;
@@ -186,31 +164,29 @@ html[data-theme="dark"] {
     --color-page-bg: var(--color-page-bg-dark);
 }
 
-/* ===== Person 2: About + Gallery + Features ===== */
 :root {
     --about-bg: #F7F7F7;
     --about-text: #2C2C2C;
-    --about-accent: #FFC964;       /* stat frame */
-    --about-label: #FFA600;        /* "About Us", "Our Services", icons */
-    --about-heading: #1D1D1D;      /* headings, paragraph, feature text */
+    --about-accent: #FFC964;
+    --about-label: #FFA600;
+    --about-heading: #1D1D1D;
     --gallery-label: #FFFFFF;
     --gallery-overlay: #000000;
-    --about-block-height: 1706px;  /* Figma: FAQ ("Why Choose Us") starts at 2491 - Hero 785 */
+    --about-block-height: 1706px;
     --about-feature-text: #1D1D1D;
-    --font-display: var(--font-heading); /* team-agreed replacement for Roslindale */
+    --font-display: var(--font-heading);
 }
 
 html[data-theme="dark"] {
-    --about-bg: #23262D;           /* Figma Dark frame */
-    --about-text: #FFFFFF;         /* "35" + label */
-    --about-accent: #FFC964;       /* stat frame */
-    --about-label: #FFA600;        /* About Us, Our Services, icons */
-    --about-heading: #F5F5F5;      /* title + paragraph */
-    --about-feature-text: #ECECEC; /* feature title + description */
+    --about-bg: #23262D;
+    --about-text: #FFFFFF;
+    --about-accent: #FFC964;
+    --about-label: #FFA600;
+    --about-heading: #F5F5F5;
+    --about-feature-text: #ECECEC;
     --gallery-label: #FFFFFF;
 }
 
-/* ===== Person 2: fonts and sizes used by about.css ===== */
 :root {
     --about-inner-width: 1280px;
     --about-stat-top: 123px;
@@ -302,4 +278,99 @@ html[data-theme="dark"] {
     --feature-text-height: 57px;
     --feature-text-font-size: 10px;
     --feature-text-line-height: 19px;
+}
+
+:root {
+
+    --faq-height: 720px;
+    --testimonials-height: 580px;
+
+    --p3-bg: #F7F7F7;
+    --p3-heading: #1D1D1D;
+    --p3-text: #2C2C2C;
+    --p3-accent: #FFA600;
+    --p3-accent-soft: #FFC964;
+    --p3-divider: rgba(29, 29, 29, 0.14);
+    --p3-card-bg: #FFFFFF;
+    --p3-card-border: rgba(29, 29, 29, 0.08);
+    --p3-card-shadow: 0 12px 32px rgba(29, 29, 29, 0.07);
+    --p3-star-empty: rgba(29, 29, 29, 0.2);
+    --p3-icon: #1D1D1D;
+
+    --p3-inner-width: 1280px;
+
+    --faq-eyebrow-top: 110px;
+    --faq-eyebrow-left: 80px;
+    --faq-eyebrow-height: 32px;
+    --faq-eyebrow-font-size: 17px;
+    --faq-eyebrow-line-height: 31.37px;
+    --faq-eyebrow-letter-spacing: 3px;
+    --faq-title-top: 155px;
+    --faq-title-left: 80px;
+    --faq-title-width: 360px;
+    --faq-title-font-size: 28px;
+    --faq-title-line-height: 42px;
+    --faq-title-letter-spacing: -0.55px;
+    --faq-intro-top: 270px;
+    --faq-intro-left: 80px;
+    --faq-intro-width: 330px;
+    --faq-intro-font-size: 16px;
+    --faq-intro-line-height: 31.37px;
+
+    --faq-list-top: 110px;
+    --faq-list-left: 520px;
+    --faq-list-width: 680px;
+    --faq-question-height: 72px;
+    --faq-question-font-size: 20px;
+    --faq-question-line-height: 28px;
+    --faq-icon-size: 16px;
+    --faq-icon-thickness: 2px;
+    --faq-answer-width: 600px;
+    --faq-answer-font-size: 14px;
+    --faq-answer-line-height: 26px;
+    --faq-answer-padding-bottom: 24px;
+    --faq-transition: 0.3s ease;
+
+    --testi-divider-top: 0;
+    --testi-divider-left: 80px;
+    --testi-divider-width: 1120px;
+    --testi-eyebrow-top: 80px;
+    --testi-eyebrow-font-size: 17px;
+    --testi-eyebrow-line-height: 31.37px;
+    --testi-eyebrow-letter-spacing: 3px;
+    --testi-title-top: 125px;
+    --testi-title-font-size: 28px;
+    --testi-title-line-height: 42px;
+    --testi-title-letter-spacing: -0.55px;
+    --testi-grid-top: 225px;
+    --testi-grid-left: 70px;
+    --testi-grid-gap: 30px;
+    --testi-card-width: 360px;
+    --testi-card-height: 280px;
+    --testi-card-padding: 32px;
+    --testi-card-radius: 0;
+    --testi-avatar-size: 64px;
+    --testi-avatar-ring: 2px;
+    --testi-meta-gap: 16px;
+    --testi-name-font-size: 20px;
+    --testi-name-line-height: 28px;
+    --testi-role-font-size: 12px;
+    --testi-role-line-height: 18px;
+    --testi-star-size: 16px;
+    --testi-comment-top: 120px;
+    --testi-comment-font-size: 14px;
+    --testi-comment-line-height: 26px;
+    --testi-quote-size: 72px;
+}
+
+html[data-theme="dark"] {
+    --p3-bg: #23262D;
+    --p3-heading: #F5F5F5;
+    --p3-text: #ECECEC;
+    --p3-divider: rgba(255, 255, 255, 0.16);
+    --p3-card-bg: #2C3038;
+    --p3-card-border: rgba(255, 255, 255, 0.1);
+    --p3-card-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+    --p3-star-empty: rgba(255, 255, 255, 0.25);
+    --p3-icon: #F5F5F5;
 }

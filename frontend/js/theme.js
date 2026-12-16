@@ -1,7 +1,3 @@
-/* ========================================
-   THEME MANAGEMENT
-   Shared interface: setTheme(name)
-   ======================================== */
 (function () {
     "use strict";
 
@@ -24,7 +20,7 @@
         try {
             window.localStorage.setItem(STORAGE_KEY, name);
         } catch (error) {
-            // The theme still works for this page view if storage is unavailable.
+
         }
 
         window.dispatchEvent(new CustomEvent("themechange", {
@@ -44,7 +40,7 @@
         try {
             savedTheme = window.localStorage.getItem(STORAGE_KEY);
         } catch (error) {
-            // Use the default theme when localStorage is unavailable.
+
         }
 
         const initialTheme = VALID_THEMES.includes(savedTheme)
@@ -54,7 +50,6 @@
         root.setAttribute("data-theme", initialTheme);
     }
 
-    // Public shared functions used by the Navbar and other project pages.
     window.getTheme = getTheme;
     window.setTheme = setTheme;
     window.toggleTheme = toggleTheme;

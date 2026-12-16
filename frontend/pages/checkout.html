@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GLORA | Order</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Manrope:wght@400;600&family=Playfair+Display+SC&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/variables.css"><link rel="stylesheet" href="../css/base.css"><link rel="stylesheet" href="../css/pages.css">
+<script src="../js/theme.js"></script><script src="../js/api.js" defer></script><script src="../js/cart.js" defer></script><script src="../js/checkout.js" defer></script>
+</head>
+<body class="inner">
+<header class="top"><a class="logo" href="../index.html">GLORA</a><a href="products.html">Products</a><a href="checkout.html">Order</a><a href="manage.html">Manage</a><a href="cart.html">Cart</a><a href="login.html">Login</a><button onclick="toggleTheme()">Light / Dark</button></header>
+<main><h1>Place your order</h1><form class="form" id="form"><input name="customerName" placeholder="Full name" required><input name="email" type="email" placeholder="Email" required><input name="phone" placeholder="Phone" required><textarea name="address" placeholder="Address" required></textarea><select name="paymentMethod"><option value="cash">Cash on delivery</option><option value="card">Card on delivery</option></select><h2>Choose quantities</h2><div id="items"></div><p id="total">Total: 0 EGP</p><button>Send order</button><p class="msg" id="msg"></p></form></main>
+</body></html>
